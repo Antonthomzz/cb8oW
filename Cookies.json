@@ -1,20 +1,7 @@
 [
     {
         "domain": ".youtube.com",
-        "expirationDate": 1811863468.805595,
-        "hostOnly": false,
-        "httpOnly": true,
-        "name": "VISITOR_PRIVACY_METADATA",
-        "path": "/",
-        "sameSite": "no_restriction",
-        "secure": true,
-        "session": false,
-        "storeId": null,
-        "value": "CgJJRBIEGgAgag%3D%3D"
-    },
-    {
-        "domain": ".youtube.com",
-        "expirationDate": 1830871737.389899,
+        "expirationDate": 1831561524.188826,
         "hostOnly": false,
         "httpOnly": true,
         "name": "__Secure-3PSID",
@@ -23,24 +10,11 @@
         "secure": true,
         "session": false,
         "storeId": null,
-        "value": "g.a000FQl6bME9NsW7kWrj0pJjnvZRWrG0QgqgsYEXCjeCcrhGWpiJXcZ7MqRhR1J4AX4NdbGNaAACgYKAcQSARASFQHGX2MigcQozolFaJWZd3jnr9B5rRoVAUF8yKr4yj30VUICiwmZp3r19-Id0076"
+        "value": "g.a000Fwl6bI4mcsGuR9uZG-_Qeh17gx0pZrpV5KeNT13oH3O226Pqq8k6qtwHnVgRWhvH11_ITgACgYKAcASARASFQHGX2MiTrNgmboRkmf-JwSml5ybrRoVAUF8yKpy9yHhgWLZTt0s2BRDchhc0076"
     },
     {
         "domain": ".youtube.com",
-        "expirationDate": 1796313518.607024,
-        "hostOnly": false,
-        "httpOnly": true,
-        "name": "GPS",
-        "path": "/",
-        "sameSite": null,
-        "secure": true,
-        "session": false,
-        "storeId": null,
-        "value": "1"
-    },
-    {
-        "domain": ".youtube.com",
-        "expirationDate": 1827847794.788786,
+        "expirationDate": 1828883236.247603,
         "hostOnly": false,
         "httpOnly": false,
         "name": "SIDCC",
@@ -49,11 +23,11 @@
         "secure": false,
         "session": false,
         "storeId": null,
-        "value": "APD_SKGNhe-36Jn1eoCGldMIW7atHEjjemHV70MRNG4SXd5218BPr2NVS7gr5k3R-oUxl0zV"
+        "value": "APD_SKE_Wv5DmkfJeAikThB043KSjbddl8JGm69W6DO2jT4kQf1lddndYXeR-IOCr88BsRDcHA"
     },
     {
         "domain": ".youtube.com",
-        "expirationDate": 1830871737.389688,
+        "expirationDate": 1831561524.188137,
         "hostOnly": false,
         "httpOnly": false,
         "name": "SID",
@@ -62,11 +36,11 @@
         "secure": false,
         "session": false,
         "storeId": null,
-        "value": "g.a000FQl6bME9NsW7kWrj0pJjnvZRWrG0QgqgsYEXCjeCcrhGWpiJ4nmYhRmM8Vt4sHWy0mPgxwACgYKAVESARASFQHGX2Mi4l6g9HxB4hsEmu4Q43UIuRoVAUF8yKqU0qneoKPjf3ifphWM21330076"
+        "value": "g.a000Fwl6bI4mcsGuR9uZG-_Qeh17gx0pZrpV5KeNT13oH3O226PqMCEWM0d3SVIVmoRv8EETKAACgYKAZMSARASFQHGX2MiQ6i15EsuMIIE1xbse7GrHRoVAUF8yKo45pTtiMBfO-ksCOw5jtw_0076"
     },
     {
         "domain": ".youtube.com",
-        "expirationDate": 1827847737.38886,
+        "expirationDate": 1828883219.690481,
         "hostOnly": false,
         "httpOnly": true,
         "name": "__Secure-1PSIDTS",
@@ -75,24 +49,11 @@
         "secure": true,
         "session": false,
         "storeId": null,
-        "value": "sidts-CjUBnJZzamsZPQF_lLACyKi9LCa0LeERZiHN2yMW394osjzAXDIkjfvEnecpZvDKZfxsjWQyuRAA"
+        "value": "sidts-CjUBHe78gSc_8_KoQElGJTcwKbwYpZlMAVdWjyxOe-c1FCK8dY6ye5UgMuSGAD6zYn2DUMRpIxAA"
     },
     {
         "domain": ".youtube.com",
-        "expirationDate": 1796312073,
-        "hostOnly": false,
-        "httpOnly": false,
-        "name": "CONSISTENCY",
-        "path": "/",
-        "sameSite": null,
-        "secure": true,
-        "session": false,
-        "storeId": null,
-        "value": "AIudn8piYj2DCX-odTnP4Hr0YcmP5-Ku3HvdVgXbvRv8NjfziYqExFUZndfyVx-hs43MzPEhcE4X6Q_Y0MPZvw2W1yp3hQ3szYWVDwo2QZLYivC9JtnF257sYoRABPD7ug-z_Ab3iH1X6UzKxWWbgvRs"
-    },
-    {
-        "domain": ".youtube.com",
-        "expirationDate": 1830871737.38937,
+        "expirationDate": 1831561524.189285,
         "hostOnly": false,
         "httpOnly": false,
         "name": "SAPISID",
@@ -101,11 +62,11 @@
         "secure": true,
         "session": false,
         "storeId": null,
-        "value": "9KOwyJ5Zo2y4J9IJ/ANkb7bbjpUFf_epE6"
+        "value": "cJb1oXJqDIrMXqN3/AmR-ZOhlIuL_3UOtS"
     },
     {
         "domain": ".youtube.com",
-        "expirationDate": 1827847794.789563,
+        "expirationDate": 1828883236.247766,
         "hostOnly": false,
         "httpOnly": true,
         "name": "__Secure-1PSIDCC",
@@ -114,11 +75,11 @@
         "secure": true,
         "session": false,
         "storeId": null,
-        "value": "APD_SKElX6LQ54m1e_P-doNVtHK7QwmpZlL5972jM3-e4hgmmbnkOT91wptaI3-tauJKBJfr"
+        "value": "APD_SKHlMSGBB4ElKTe4pmgAi6L4tdq4fWB3aPxOTolfKofUucYrm-OeGSQTMxF-TqDrFd5mDg"
     },
     {
         "domain": ".youtube.com",
-        "expirationDate": 1830871737.389218,
+        "expirationDate": 1831561524.189064,
         "hostOnly": false,
         "httpOnly": true,
         "name": "SSID",
@@ -127,11 +88,11 @@
         "secure": true,
         "session": false,
         "storeId": null,
-        "value": "AHXCe5SIUWCQTG6u_"
+        "value": "AwpbTIt0kptPAp5lu"
     },
     {
         "domain": ".youtube.com",
-        "expirationDate": 1830871737.389447,
+        "expirationDate": 1831561524.189413,
         "hostOnly": false,
         "httpOnly": false,
         "name": "__Secure-1PAPISID",
@@ -140,11 +101,11 @@
         "secure": true,
         "session": false,
         "storeId": null,
-        "value": "9KOwyJ5Zo2y4J9IJ/ANkb7bbjpUFf_epE6"
+        "value": "cJb1oXJqDIrMXqN3/AmR-ZOhlIuL_3UOtS"
     },
     {
         "domain": ".youtube.com",
-        "expirationDate": 1830871737.389801,
+        "expirationDate": 1831561524.188689,
         "hostOnly": false,
         "httpOnly": true,
         "name": "__Secure-1PSID",
@@ -153,11 +114,11 @@
         "secure": true,
         "session": false,
         "storeId": null,
-        "value": "g.a000FQl6bME9NsW7kWrj0pJjnvZRWrG0QgqgsYEXCjeCcrhGWpiJpzhMbw1rP14Dn93TPTm4UwACgYKAVsSARASFQHGX2MiWl0t2aSPQBrKv8o6in452hoVAUF8yKpT-ohAr1WkK-wl5OJB_fXH0076"
+        "value": "g.a000Fwl6bI4mcsGuR9uZG-_Qeh17gx0pZrpV5KeNT13oH3O226PqwiPfDHT0U1GFYhBdhMffjgACgYKAUQSARASFQHGX2MihexxVPpgma--HyejYzviVxoVAUF8yKqSrjjojT006GaQzDBhiERd0076"
     },
     {
         "domain": ".youtube.com",
-        "expirationDate": 1830871737.389568,
+        "expirationDate": 1831561524.18953,
         "hostOnly": false,
         "httpOnly": false,
         "name": "__Secure-3PAPISID",
@@ -166,11 +127,11 @@
         "secure": true,
         "session": false,
         "storeId": null,
-        "value": "9KOwyJ5Zo2y4J9IJ/ANkb7bbjpUFf_epE6"
+        "value": "cJb1oXJqDIrMXqN3/AmR-ZOhlIuL_3UOtS"
     },
     {
         "domain": ".youtube.com",
-        "expirationDate": 1827847794.789774,
+        "expirationDate": 1828883236.247844,
         "hostOnly": false,
         "httpOnly": true,
         "name": "__Secure-3PSIDCC",
@@ -179,11 +140,11 @@
         "secure": true,
         "session": false,
         "storeId": null,
-        "value": "APD_SKFMaZbZCx632e93lAXEi59dmy5aGH6ue98OacT3RGRX0kGY2YcaDXdBITSJdmQs56oE"
+        "value": "APD_SKGoK2mFxXs4TGtgMLol2BUNFmTVgU7FMBmyAyVb6Y3AKvATbxut7EhZbJ4X_ZsuOcg8WOI"
     },
     {
         "domain": ".youtube.com",
-        "expirationDate": 1827847737.389087,
+        "expirationDate": 1828883219.691007,
         "hostOnly": false,
         "httpOnly": true,
         "name": "__Secure-3PSIDTS",
@@ -192,24 +153,11 @@
         "secure": true,
         "session": false,
         "storeId": null,
-        "value": "sidts-CjUBnJZzamsZPQF_lLACyKi9LCa0LeERZiHN2yMW394osjzAXDIkjfvEnecpZvDKZfxsjWQyuRAA"
+        "value": "sidts-CjUBHe78gSc_8_KoQElGJTcwKbwYpZlMAVdWjyxOe-c1FCK8dY6ye5UgMuSGAD6zYn2DUMRpIxAA"
     },
     {
         "domain": ".youtube.com",
-        "expirationDate": 1811849209.319108,
-        "hostOnly": false,
-        "httpOnly": true,
-        "name": "__Secure-YNID",
-        "path": "/",
-        "sameSite": "no_restriction",
-        "secure": true,
-        "session": false,
-        "storeId": null,
-        "value": "CuwBCAUSngEBDB6PDE1BTGnXqXjiEENUjWBRBg-Um0MLiSvAwm8KZlZfBHc8UNUSSXbAYDJb6SNe1dwCF5ZTD05MNYkULg-dz-EoJl58E2xzwasec1LVpg_d79EsYsS5Rw7sJu9ho1BLgLVXlTZlgrlO0jPuhUXpVMqbPvFFeYc70x6R_uGuDf4sqhKcXFgOUscQDXeEAgqPIIskFDUzhW6SrpWisigFMkUBHFj1alBTJAah7ML3j2qqUIFtrn2wCql-iW-QsNAPRGW_0DEevirw7bmtYUMv8H5dOVMm2uNWrsDTYvoIODbmwZTFRwc"
-    },
-    {
-        "domain": ".youtube.com",
-        "expirationDate": 1830871737.389272,
+        "expirationDate": 1831561524.189172,
         "hostOnly": false,
         "httpOnly": false,
         "name": "APISID",
@@ -218,11 +166,11 @@
         "secure": false,
         "session": false,
         "storeId": null,
-        "value": "uXiezMIVxB_rVGaD/AgTvYfAvgJE3gVGrE"
+        "value": "FAvqo8WeeDM47igi/AQGQRPdIUeJ8PapSI"
     },
     {
         "domain": ".youtube.com",
-        "expirationDate": 1830871737.389159,
+        "expirationDate": 1831561524.188955,
         "hostOnly": false,
         "httpOnly": true,
         "name": "HSID",
@@ -231,11 +179,11 @@
         "secure": false,
         "session": false,
         "storeId": null,
-        "value": "ACh0NSW81nmKGCNOj"
+        "value": "AXYNQXTQxOQ25yHdW"
     },
     {
         "domain": ".youtube.com",
-        "expirationDate": 1830871737.60898,
+        "expirationDate": 1831545814.915589,
         "hostOnly": false,
         "httpOnly": true,
         "name": "LOGIN_INFO",
@@ -244,11 +192,11 @@
         "secure": true,
         "session": false,
         "storeId": null,
-        "value": "AFmmF2swRAIgIjXUmnkZ2HLw1jXRrqHPWmoe0hU4FwHHZtEaxVhjRSQCIBHikDwSKwGwRxDcLMPdZFaYIyBuANck20iukZkM6WXR:QUQ3MjNmd0htUG1jRF9udnZwYm5iRmNraTZ3dWdpV01PLXNrd19GMDlKbTVuN2d4YmpKaUtTR1pocW5MV085aWZQLS01NzA0ckRqQlhvXzRTWjJlYjYyam1LU2RsNHRZb3M1VW5XUTN3UjdmMTJ4MVVzbjJadGlwS3cyTlNqdFRPbnRFT1dQZWVUT2Q4NlJnR0plR0IybVpfUFFSM3F0QkR3"
+        "value": "AFmmF2swRQIgWzmbcLkYIxAa5n42_H1IY768r1ohLzp0Zs1Abix2-gECIQDmU6BWqMaNCnd5u-X1m57hf8_xUg7e3BQvEkk1UnTXNg:QUQ3MjNmeWRpYXc5UkdsQkdCTnFKQ3YyRWxGOEE4WF9GdFlXQXdCS0NsblJUVXZUY3JqX1RvM1A5RlNrTzI1aWQ1S1locjVHNENLOGdWTzAyV3hHcDhmazFPUThTdjd1LUY2ejVGcmdQMDRsakQwd2RhOHk5ejBPSFF5SFEzR1NJU1lZMHhXS1BiV3g0WXhZTEVjelFOUUxtZFlOVzNDOWRB"
     },
     {
         "domain": ".youtube.com",
-        "expirationDate": 1830871795.319644,
+        "expirationDate": 1831907233.81607,
         "hostOnly": false,
         "httpOnly": false,
         "name": "PREF",
@@ -257,19 +205,6 @@
         "secure": true,
         "session": false,
         "storeId": null,
-        "value": "tz=Asia.Jakarta&f7=100&f5=20000&f6=40000000"
-    },
-    {
-        "domain": ".youtube.com",
-        "expirationDate": 1811863468.805329,
-        "hostOnly": false,
-        "httpOnly": true,
-        "name": "VISITOR_INFO1_LIVE",
-        "path": "/",
-        "sameSite": "no_restriction",
-        "secure": true,
-        "session": false,
-        "storeId": null,
-        "value": "YWsknECA7fg"
+        "value": "f6=40000000&tz=Asia.Jakarta&f7=100"
     }
 ]
